@@ -1,0 +1,75 @@
+*{
+    padding: 0%; /*rrelleno*/
+    margin: 0%;
+    box-sizing: border-box;
+}
+body{
+     font-family: "Nunito Sans", sans-serif;/*fuente*/
+}
+#menu{
+    width: 100%;/*ancho de la pagina*/
+    padding: 4em 7em;
+    display: flex;/*hace que las cajas grandes esten una alado de la otra*/    
+    justify-content: space-between;/*separa las cajas del de una de la otra*/
+}
+li{
+    list-style: none;
+}
+ul{
+    width: 35%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+button{
+    background-color: #372865;
+    color: white;
+    padding: 18px;
+    border-radius: 5%;
+    border: none;
+}
+#banner{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 4em 7em;
+}
+.uno{
+    display: flex;
+    flex-direction: column;
+    gap: 1em;
+}
+div p:first-of-type{/*hace que solo se modifique el primero de todos*/
+    
+    background-color: #372865;
+    color: #ccc1e6;
+    padding: 0.5em;
+    border-radius: 23px;
+    width: 45%;
+    text-align: center;
+    font-size: 17px;    
+}
+div h1{
+    color: #353252;
+    font-size: 55px;
+    width: 66%;
+
+}
+div p{
+    color: #545454;
+    width: 48%;
+}
+input{
+    padding: 1em;
+    border: solid 1px #e3e3e3;
+    border-radius: 5%;
+    color: #e3e3e3;
+    font: size 16px; ;
+}
+#banner img{
+    width: 30%;
+}
+#pie{
+    padding: 4em 7em;
+}
